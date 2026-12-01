@@ -8,7 +8,7 @@ package-mode = false
 [tool.poetry.dependencies]
 python = "^3.11"
 fastapi = ">=0.115,<0.166"
-uvicorn = {extras = ["standard"], version = ">=0.32,<0.55"}
+uvicorn = {extras = ["standard"], version = ">=0.32,<0.56"}
 anthropic = ">=0.40,<0.126"
 sqlalchemy = "^2.0"
 psycopg2-binary = "^2.9"
@@ -22,7 +22,7 @@ langfuse = "^4.14.0"
 
 [tool.poetry.group.dev.dependencies]
 pytest = ">=8.3,<10.0"
-httpx = "^0.28"
+httpx = ">=0.28,<0.30"
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
